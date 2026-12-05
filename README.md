@@ -1,47 +1,45 @@
-# Research-Data-Analyst-Portfolio
+# Research & Data Analyst Portfolio
 
-# Data Analytics Portfolio
+End-to-end data analytics, statistical exploration, SQL reporting, and predictive modeling portfolio covering retail sales analysis, RFM + K-Means customer segmentation, and time-series demand forecasting.
 
-Welcome to my Data Analytics Portfolio! This repository showcases the projects and assignments I've completed during my Cisco Data Analytics course. Here, you'll find a collection of data analysis projects, reports, and visualizations that demonstrate my skills and progress in the field of data analytics.
+---
 
-Feel free to explore the projects, read the reports, and get insights into my data analysis journey. If you have any questions or feedback, please don't hesitate to reach out.
+## Portfolio Workflow
 
-## Table of Contents
+```mermaid
+flowchart LR
+    D["Raw / Synthetic Business Data"] --> EDA["Exploratory Data Analysis & Cleaning"]
+    EDA --> SQL["SQL KPI & Cohort Queries"]
+    EDA --> SEG["RFM + K-Means Customer Segmentation"]
+    EDA --> TS["Time-Series Demand Forecasting"]
+```
 
-- [Project 1: Analyzing Sales Data](project1/)
-- [Project 2: Customer Segmentation](project2/)
-- [Project 3: Time Series Forecasting](project3/)
-- [Assignment 1: Exploratory Data Analysis](assignment1/)
-- [Assignment 2: Data Visualization](assignment2/)
+---
 
-Each project or assignment is organized in its respective directory, where you can find code, data, and detailed documentation. Click on the links above to explore each item in detail.
+## Projects Included
 
-Happy exploring!
+| Module | File | Focus & Methods |
+| :--- | :--- | :--- |
+| **Sales & Revenue Analysis** | `src/sales_analysis.py`, `sql/sales_queries.sql` | Monthly revenue trends, category mix, top products, SQL window functions |
+| **Customer Segmentation** | `src/customer_segmentation.py` | RFM (Recency, Frequency, Monetary) scoring + K-Means clustering |
+| **Time-Series Forecasting** | `src/time_series_forecast.py` | Moving average, trend regression, and seasonal index forecasting |
+| **Test Suite** | `tests/test_analytics.py` | Unit tests for KPI aggregation, RFM scoring, and forecast outputs |
 
+---
 
-# Data Analyst Portfolio Skills Checklist
+## Quickstart
 
-## Data Analysis Skills
-- [ ] Proficient in data cleaning and preprocessing.
-- [ ] Strong statistical analysis skills.
-- [ ] Experience with data visualization tools (e.g., Matplotlib, Seaborn).
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+pytest
+```
 
-## Project Documentation
-- [ ] Clear project descriptions explaining objectives and methodologies.
-- [ ] Code documentation for easy understanding and reproducibility.
-- [ ] Well-organized project folders with datasets, notebooks, and reports.
+Run individual analyses:
 
-## Data Visualization
-- [ ] Effective use of charts and graphs to convey insights.
-- [ ] Ability to create interactive data visualizations (e.g., Tableau, Plotly).
-- [ ] Storytelling through data visualization.
-
-## Communication
-- [ ] Strong written and verbal communication skills.
-- [ ] Ability to present findings to both technical and non-technical audiences.
-- [ ] Use of storytelling to convey data-driven insights.
-
-## Tools and Technologies
-- [ ] Proficiency in programming languages (e.g., Python, R).
-- [ ] Familiarity with SQL for data querying.
-- [ ] Experience with data analysis libraries (e.g., Pandas, NumPy).
+```bash
+python -m src.sales_analysis
+python -m src.customer_segmentation
+python -m src.time_series_forecast
+```
